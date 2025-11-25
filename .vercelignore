@@ -1,0 +1,7 @@
+# Ignore backend and discord-bot folders (not needed for Vercel deployment)
+backend/
+discord-bot/
+.bolt/
+*.env
+.env.local
+.env.*.local

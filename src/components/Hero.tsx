@@ -49,7 +49,7 @@ export default function Hero() {
         </div>
 
         <div className="mt-12 text-slate-400 text-sm">
-          <p>Java & Bedrock Compatible</p>
+          <p>Java Compatible</p>
         </div>
       </div>
 

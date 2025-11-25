@@ -7,11 +7,11 @@ export default function FAQ() {
   const faqs = [
     {
       question: 'How do I join the server?',
-      answer: 'Use the server IP: play.kingdomsmp.net on either Java Edition or Bedrock Edition. The server runs on Fabric 1.21.1 but is compatible with both platforms.',
+      answer: 'Use the server IP: play.kingdomsmp.net on Java Edition. The server runs on Fabric 1.21.1.',
     },
     {
       question: 'Is this Java or Bedrock?',
-      answer: 'Both! Kingdom SMP supports both Java Edition and Bedrock Edition players. You can play on PC, console, or mobile.',
+      answer: 'Java Edition only. Kingdom SMP supports Java Edition players on PC.',
     },
     {
       question: 'What version does the server run?',
